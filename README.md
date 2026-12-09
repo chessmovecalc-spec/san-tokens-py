@@ -76,7 +76,7 @@ The exit code is 1 if any move was invalid, so it works in shell scripts and CI 
 | Suffix | `+`, `#` | One of them at most |
 | Glyph | `!`, `?`, `!!`, `??`, `!?`, `?!` | Mapped to plain-English names |
 
-If you are new to the notation itself (why the knight is `N`, how disambiguation is decided, how castling and promotion are written), the [ChessMoveCalc notation guide](https://chessmovecalc.com/blog/chess-notation-explained/) walks through it with diagrams. I built ChessMoveCalc, and this tokenizer is the kind of check that sits behind a notation explainer.
+If you are new to the notation itself (why the knight is `N`, how disambiguation is decided, how castling and promotion are written), the [ChessMoveCalc notation guide](https://chessmovecalc.com/blog/chess-notation-explained/) walks through it with examples. I built ChessMoveCalc, and this tokenizer is the kind of check that sits behind a notation explainer.
 
 ## Tests
 
